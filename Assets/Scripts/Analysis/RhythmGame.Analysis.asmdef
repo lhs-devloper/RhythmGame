@@ -1,0 +1,14 @@
+{
+    "name": "RhythmGame.Analysis",
+    "rootNamespace": "RhythmGame.Analysis",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
